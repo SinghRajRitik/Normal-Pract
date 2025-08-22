@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@import '@fontsource-variable/fraunces';
+@import '@fontsource/cedarville-cursive';
+
+.font-primary{
+    
+  font-family: 'Fraunces Variable', serif;
+
+}
+.font-logo{
+    font-family: 'Cedarville Cursive', cursive;
+}
+
+
+
